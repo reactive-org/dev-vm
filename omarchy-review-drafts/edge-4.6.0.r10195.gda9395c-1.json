@@ -1,0 +1,25 @@
+{
+  "channel": "edge",
+  "detail": "This Omarchy release changes setup programs that Omarchy VM Manager hasn't reviewed yet. Update Omarchy VM Manager, or try the other channel. (Changed setup step: 'systemctl enable cups.service\\n')",
+  "draft_entry": {
+    "description": "Omarchy 4.6.0.r10195.gda9395c-1 (edge): DRAFT, not reviewed",
+    "id": "lean-4.6.0.r10195.gda9395c-1",
+    "owner_programs": null,
+    "owner_setup_contract_sha256": "TO REVIEW"
+  },
+  "format": 1,
+  "install_scripts": {},
+  "outcome": "blocked",
+  "packages": {
+    "omarchy-dev": {
+      "filename": "omarchy-dev-4.6.0.r10195.gda9395c-1-aarch64.pkg.tar.zst",
+      "sha256": "616bed0f4a1b91fd46b0ee482961cedbfc4d2aa4e4438e15a7c23a91e5a19814",
+      "version": "4.6.0.r10195.gda9395c-1"
+    },
+    "omarchy-settings-dev": {
+      "filename": "omarchy-settings-dev-4.6.0.r10195.gda9395c-1-aarch64.pkg.tar.zst",
+      "sha256": "9d02988f915b2f00144d74db112a6b030ca1d2c3be1410e662873fb04e1d264e",
+      "version": "4.6.0.r10195.gda9395c-1"
+    }
+  }
+}
